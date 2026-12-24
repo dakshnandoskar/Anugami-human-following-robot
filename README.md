@@ -4,6 +4,8 @@
 
 ### A four-wheeled Arduino robot that sees you and rolls after you.
 
+🏆 **1st Rank, Electronic Mela 2.0**
+
 *The follow-me idea behind a self-driving trolley bag, built small.*
 
 ![Arduino Uno](https://img.shields.io/badge/Arduino-Uno-00979D?style=for-the-badge&logo=arduino&logoColor=white)
