@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🤖 Human Following System
+# 🤖 Anugami: Human Following System
 
 ### A four-wheeled Arduino robot that sees you and rolls after you.
 
