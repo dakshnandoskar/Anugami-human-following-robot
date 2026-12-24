@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🤖 Anugami: Human Following System
+# 🤖 Anugami
 
 ### A four-wheeled Arduino robot that sees you and rolls after you.
 
@@ -11,7 +11,7 @@
 ![Sensors](https://img.shields.io/badge/Sensors-Ultrasonic_+_2×_IR-6C3BF5?style=for-the-badge)
 ![Version](https://img.shields.io/badge/Hardware-Mark_3-FFC400?style=for-the-badge)
 
-<img src="images/mark-3.jpg" alt="The Mark 3 robot on its metal base" width="420">
+<img src="images/mark-3.jpg" alt="Anugami Mark 3 on its metal base" width="420">
 
 **[How it works](#-how-it-works)** ·
 **[Be the robot](#-be-the-robot)** ·
@@ -64,7 +64,7 @@ flowchart TD
 
 ## 🎮 Be the robot
 
-You are the Arduino. Pick what to do, then open the answer.
+You are Anugami. Pick what to do, then open the answer.
 
 <details>
 <summary><b>Level 1:</b> a hand is 10 cm in front of you. Both IR sensors read 1.</summary>
@@ -218,7 +218,7 @@ Install version 1 of the Adafruit Motor Shield library. Version 2 is for a diffe
 
 ## 🚧 Limitations and next steps
 
-- It follows the nearest object, not a particular person.
+- Anugami follows the nearest object, not a particular person.
 - It moves forward only when something is under 15 cm away.
 - It does not steer around obstacles.
 - With no ultrasonic echo, it can repeat its last movement instead of stopping.
@@ -233,12 +233,14 @@ Install version 1 of the Adafruit Motor Shield library. Version 2 is for a diffe
 
 ## 📚 Project documents
 
+These were submitted under the college title "Human Following System".
+
 | 📄 [Report](docs/project-report.pdf) | 🖼️ [Poster](docs/poster.pdf) | 📽️ [Slides](docs/slides.pdf) |
 |:---:|:---:|:---:|
 | 17 pages | 1 page, A2 | 8 slides |
 
 ## 🙌 Credits
 
-**Robot, report, poster and slides:** Daksh Nandoskar and Jainam Gandhi, for *Fundamentals of IoT* at SAL Institute of Diploma Studies, Ahmedabad.
+**Anugami robot, report, poster and slides:** Daksh Nandoskar and Jainam Gandhi, for *Fundamentals of IoT* at SAL Institute of Diploma Studies, Ahmedabad.
 
-**Arduino sketch:** created by **DIY Builder** (Instagram: `diy.builder`), version 1.1, 7 March 2022. We used it to run our robot. It is not our own code, and the original header is kept in the file. The sketch came without a license, so ask its author before reusing it.
+**Arduino sketch:** created by **DIY Builder** (Instagram: `diy.builder`), version 1.1, 7 March 2022. We used it to run Anugami. It is not our own code, and the original header is kept in the file. The sketch came without a license, so ask its author before reusing it.
