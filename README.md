@@ -2,6 +2,8 @@
 
 # 🤖 Anugami
 
+**अनुगामी** · *anugāmī* · Sanskrit for **"one who follows"**
+
 ### A four-wheeled Arduino robot that sees you and rolls after you.
 
 🏆 **1st Rank, Electronic Mela 2.0**
@@ -25,6 +27,8 @@
 </div>
 
 ---
+
+> **Why "Anugami"?** The Sanskrit word joins *anu* (after) and *gāmī* (one who goes): someone who goes after you. That is this robot's whole job.
 
 ## ⚡ At a glance
 
